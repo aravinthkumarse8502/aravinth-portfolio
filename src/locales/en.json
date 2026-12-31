@@ -1,0 +1,76 @@
+{
+  "nav": {
+    "Home": "Home",
+    "Skills": "Skills",
+    "Works": "Works",
+    "About": "About",
+    "Contact": "Contact"
+  },
+  "language": "Language",
+  "talk": "Let's talk",
+  "menu": "Menu",
+  "toggle": "Toggle navigation",
+  "hero": {
+    "availability": "Open to work",
+    "hello": "Hello, I’m",
+    "name": "Aravinthkumar K",
+    "role": "MERN Stack Developer",
+    "intro": "I build responsive web apps with React, Node.js and MongoDB. Based in Chennai, India.",
+    "view": "View projects",
+    "contact": "Contact me"
+  },
+  "skills": {
+    "title": "Technical skills",
+    "frontend": "Frontend",
+    "backend": "Backend",
+    "tools": "Languages & tools",
+    "concepts": "Concepts",
+    "typescript": "Basic TypeScript",
+    "jwt": "JWT Authentication",
+    "api": "API Integration",
+    "responsive": "Responsive Design",
+    "debug": "Debugging"
+  },
+  "works": {
+    "title": "Featured work",
+    "demo": "Live Demo",
+    "soon": "Link coming soon",
+    "concept": "{name} concept",
+    "projects": {
+      "taxi": {
+        "title": "Taxi Earnings Tracker App",
+        "description": "Record each fare and review daily income in one place.",
+        "stack": "React · Node.js · MongoDB",
+        "image": "/work0.svg"
+      },
+      "portfolio": {
+        "title": "Personal Portfolio Website",
+        "description": "Explore my work, skills and background on any screen.",
+        "stack": "React · Tailwind CSS · GSAP",
+        "image": "/work1.svg"
+      },
+      "voice": {
+        "title": "AI Voice Agent Application",
+        "description": "In progress — connecting voice input to backend services for automated responses.",
+        "stack": "JavaScript · Voice processing · APIs",
+        "image": "/work2.svg"
+      }
+    }
+  },
+  "about": {
+    "title": "About me",
+    "body": "I’m Aravinthkumar K, a MERN stack developer based in Chennai, India. I graduated from Bharathidasan University with a BCA in 2026. I love turning everyday problems into responsive web applications that can grow with their users.",
+    "download": "Download resume",
+    "resume": "/Aravinth-Kumar-Resume.txt"
+  },
+  "contact": {
+    "title": "Let's work\ntogether",
+    "linkedin": "LinkedIn profile",
+    "name": "Name",
+    "email": "Email",
+    "message": "Message",
+    "submit": "Open email draft",
+    "subject": "Portfolio enquiry from {name}",
+    "ready": "Send the draft in your email app. If it didn’t open, write to {email}."
+  }
+}

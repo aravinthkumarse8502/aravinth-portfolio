@@ -1,0 +1,22 @@
+Aravinthkumar K
+MERN Stack Developer | Chennai, India
+vjaravinth2002@gmail.com | https://github.com/aravinthkumarse8502
+https://www.linkedin.com/in/aravinthkumarse8502
+
+EDUCATION
+Bachelor of Computer Applications, Bharathidasan University, 2026
+
+PROJECTS
+Taxi Earnings Tracker App
+Built a full-stack application for recording fares and tracking daily income.
+
+Personal Portfolio Website
+Created responsive layouts for desktop and mobile to showcase projects and skills.
+
+AI Voice Agent Application (in progress)
+Exploring voice processing and backend integration for automated responses.
+
+SKILLS
+HTML5, CSS3, JavaScript, basic TypeScript, React, Bootstrap, Tailwind CSS
+Node.js, Express, REST APIs, JWT authentication, MongoDB, Mongoose
+Git, GitHub, VS Code, Postman, npm
